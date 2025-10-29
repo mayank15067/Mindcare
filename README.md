@@ -41,7 +41,4 @@ Multi-language emotional support
 Therapist connection system
 
 
-
-Demo (Coming Soon)
-
-Team: Mayank Gupta & Team CodeHealers
+Team: Mayank Gupta & Team Codeclan
